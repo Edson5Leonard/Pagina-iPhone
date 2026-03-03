@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 17 - Espectacular</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <!-- Hero Section - con clase fade-in -->
+    <section class="hero fade-in">
+        <h1>iPhone 17</h1>
+        <p class="subtitulo">Espectacolor.</p>
+        <p class="descripcion">El futuro llegó. Diseño resistente, cámara revolucionaria y el chip A19 Pro.</p>
+        <div class="hero-imagen">
+            <img src="/ima/imagen 1.jfif" alt="iPhone 17">
+        </div>
+    </section>
+
+    <!-- Sección Diseño -->
+    <section class="diseno fade-in">
+        <div class="contenedor-texto">
+            <h2>Diseño. <span>Aún más sorprendente. Aún más resistente.</span></h2>
+            <p>Bordes redondeados, marco más delgado y Ceramic Shield 2. Pantalla Super Retina XDR de 6.3 pulgadas con ProMotion de 120 Hz.</p>
+        </div>
+        <div class="contenedor-imagen">
+            <img src="/ima/BG-IPHONE-2048px_IPHONE-17-PRO-MAX_BACK.webp" alt="Diseño iPhone 17">
+        </div>
+    </section>
+
+    <!-- Sección Cámara -->
+    <section class="camara fade-in">
+        <div class="contenedor-imagen">
+            <img src="/ima/iPhone 17 Pro SOURCE Julian Chokkattu.webp" alt="Cámara iPhone 17">
+        </div>
+        <div class="contenedor-texto">
+            <h2>Cámara. <span>Una revolución en resolución.</span></h2>
+            <p>Cámara Fusion principal de 48 MP y ultra gran angular de 48 MP. Selfies grupales con Center Stage de 18 MP. Captura Dual y más.</p>
+        </div>
+    </section>
+
+    <!-- Sección Chip -->
+    <section class="chip fade-in">
+        <div class="contenedor-texto">
+            <h2>Chip A19. <span>Derrocha poder. Desborda energía.</span></h2>
+            <p>Hasta 30 horas de batería. Carga rápida: 50% en 20 minutos. GPU hasta 2.1 veces más rápida. Ideal para juegos AAA y Apple Intelligence.</p>
+        </div>
+        <div class="contenedor-imagen">
+            <img src="/ima/ima_2.webp" alt="Chip A19">
+        </div>
+    </section>
+
+    <!-- Especificaciones -->
+    <section class="especificaciones fade-in">
+        <h2>¿Qué ganas al cambiar a iPhone 17?</h2>
+        <div class="grid-especificaciones">
+            <div class="espec-item">
+                <p class="valor">6.3″</p>
+                <p class="etiqueta">Pantalla Super Retina XDR con ProMotion</p>
+            </div>
+            <div class="espec-item">
+                <p class="valor">48 + 48 MP</p>
+                <p class="etiqueta">Sistema de dos cámaras Fusion</p>
+            </div>
+            <div class="espec-item">
+                <p class="valor">18 MP</p>
+                <p class="etiqueta">Cámara frontal Center Stage</p>
+            </div>
+            <div class="espec-item">
+                <p class="valor">A19 Pro</p>
+                <p class="etiqueta">Chip con Neural Accelerators</p>
+            </div>
+            <div class="espec-item">
+                <p class="valor">Hasta 30 h</p>
+                <p class="etiqueta">Batería para reproducción de video</p>
+            </div>
+            <div class="espec-item">
+                <p class="valor">3x</p>
+                <p class="etiqueta">Más resistente a rayones con Ceramic Shield 2</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="contacto-barra fade-in">
+        <h3>¿Te interesa? Contáctanos directamente</h3>
+        <div class="botones-contacto">
+            <a href="https://w.app/luanht" class="boton whatsapp" target="_blank">📱 Escribir por WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="fade-in">
+        <p>© 2025 iPhone 17. Todos los derechos reservados.</p>
+        <p><a href="#">Aviso legal</a> | <a href="#">Política de privacidad</a></p>
+    </footer>
+
+    <!-- JavaScript para animaciones -->
+    <script>
+        // Intersection Observer para animaciones al hacer scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    // Opcional: dejar de observar una vez visible
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.2 }); // Aparece cuando el 20% de la sección es visible
+
+        // Seleccionar todos los elementos con clase 'fade-in'
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Efecto de onda en botones (opcional)
+        document.querySelectorAll('.boton').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                let x = e.clientX - e.target.getBoundingClientRect().left;
+                let y = e.clientY - e.target.getBoundingClientRect().top;
+
+                let ripple = document.createElement('span');
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.classList.add('ripple');
+
+                this.appendChild(ripple);
+
+                setTimeout(() => {
+                    ripple.remove();
+                }, 600);
+            });
+        });
+    </script>
+</body>
+</html>

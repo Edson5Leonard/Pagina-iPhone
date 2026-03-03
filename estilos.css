@@ -1,0 +1,294 @@
+/* estilos.css - Inspirado en Apple + animaciones */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1d1d1f;
+    line-height: 1.47059;
+    font-weight: 400;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+    letter-spacing: -0.003em;
+}
+
+/* Animaciones de entrada */
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s cubic-bezier(0.2, 0.9, 0.3, 1), transform 0.8s cubic-bezier(0.2, 0.9, 0.3, 1);
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 80px 20px 40px;
+    background-color: #f5f5f7;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    margin: 0;
+    background: linear-gradient(135deg, #1d1d1f, #444);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero .subtitulo {
+    font-size: 2.5rem;
+    margin: 10px 0 0;
+    color: #1d1d1f;
+}
+
+.hero .descripcion {
+    font-size: 1.5rem;
+    color: #86868b;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.hero-imagen img {
+    max-width: 100%;
+    height: auto;
+    margin-top: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.hero-imagen img:hover {
+    transform: scale(1.02);
+}
+
+/* Secciones generales */
+section {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.diseno, .camara, .chip {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin: 100px auto;
+}
+
+.camara {
+    flex-direction: row-reverse;
+}
+
+.contenedor-texto {
+    flex: 1;
+}
+
+.contenedor-texto h2 {
+    font-size: 2.5rem;
+    margin: 0 0 20px;
+}
+
+.contenedor-texto h2 span {
+    display: block;
+    font-size: 2rem;
+    color: #86868b;
+    font-weight: 400;
+    margin-top: 5px;
+}
+
+.contenedor-texto p {
+    font-size: 1.3rem;
+    color: #515154;
+}
+
+.contenedor-imagen {
+    flex: 1;
+    overflow: hidden;
+    border-radius: 30px;
+}
+
+.contenedor-imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 30px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    transition: transform 0.5s ease;
+}
+
+.contenedor-imagen img:hover {
+    transform: scale(1.05);
+}
+
+/* Especificaciones */
+.especificaciones {
+    background-color: #f5f5f7;
+    padding: 60px 20px;
+    border-radius: 40px;
+    text-align: center;
+}
+
+.especificaciones h2 {
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+}
+
+.grid-especificaciones {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.espec-item {
+    background: white;
+    padding: 25px 15px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.espec-item:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.1);
+    background-color: #fafafa;
+}
+
+.espec-item .valor {
+    font-size: 2rem;
+    font-weight: 600;
+    margin: 0 0 5px;
+    color: #1d1d1f;
+}
+
+.espec-item .etiqueta {
+    font-size: 1rem;
+    color: #86868b;
+    margin: 0;
+}
+
+/* Barra de contacto */
+.contacto-barra {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-top: 1px solid #d2d2d7;
+    border-bottom: 1px solid #d2d2d7;
+}
+
+.contacto-barra h3 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.botones-contacto {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.boton {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    padding: 15px 40px;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.boton.email {
+    background-color: #0071e3;
+    color: white;
+}
+
+.boton.email:hover {
+    background-color: #005bbf;
+    transform: scale(1.05);
+}
+
+.boton.whatsapp {
+    background-color: #25D366;
+    color: white;
+}
+
+.boton.whatsapp:hover {
+    background-color: #128C7E;
+    transform: scale(1.05);
+}
+
+/* Efecto de onda en botones */
+.ripple {
+    position: absolute;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.6);
+    width: 100px;
+    height: 100px;
+    transform: translate(-50%, -50%) scale(0);
+    animation: ripple-animation 0.6s ease-out;
+    pointer-events: none;
+}
+
+@keyframes ripple-animation {
+    to {
+        transform: translate(-50%, -50%) scale(4);
+        opacity: 0;
+    }
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #86868b;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #515154;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero h1 { font-size: 3rem; }
+    .hero .subtitulo { font-size: 1.8rem; }
+    .diseno, .camara, .chip {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    .camara {
+        flex-direction: column;
+    }
+    .contenedor-texto h2 {
+        font-size: 2rem;
+    }
+    .contenedor-texto h2 span {
+        font-size: 1.5rem;
+    }
+    .botones-contacto {
+        flex-direction: column;
+        align-items: center;
+    }
+    .boton {
+        width: 80%;
+        text-align: center;
+    }
+}
